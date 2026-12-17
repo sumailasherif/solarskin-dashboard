@@ -11,8 +11,9 @@ import { LogoMark } from './LogoMark';
 const LINKS = ['story', 'measure', 'impact', 'method', 'team', 'faq'] as const;
 
 // Sections without their own link that should light up another link's dot:
-// the SDGs part follows the pilot figures, so it counts as "Impact".
-const ALIAS: Record<string, string> = { sdgs: 'impact' };
+// the SDGs part follows the pilot figures, so it counts as "Impact", and the journey
+// (challenge phases) follows "Method".
+const ALIAS: Record<string, string> = { sdgs: 'impact', journey: 'method' };
 
 /** The id of the section in the middle of the screen right now (null at the very top). */
 function useActiveSection() {

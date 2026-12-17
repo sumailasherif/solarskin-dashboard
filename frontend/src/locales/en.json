@@ -22,6 +22,7 @@
   },
   "hero": {
     "eyebrow": "Façade solar pilot · Fergana, Uzbekistan",
+    "badge": "Advanced to Phase 2 · Global Sustainability Challenge 2026-27",
     "line1": "Sunny walls,",
     "line2": "clean power.",
     "lead": "Solar modules on the walls of apartment blocks. Every watt they make and every degree they keep off the wall, measured.",
@@ -221,6 +222,36 @@
       "sensorKit": "Electronic components",
       "almatyBlocks": "Apartment blocks, Almaty"
     }
+  },
+  "journey": {
+    "title": "From idea to wall",
+    "lead": "SolarSkin has advanced to Phase 2 of the Global Sustainability Challenge 2026-27. Now we build the prototype, test it and improve it.",
+    "link": "About the challenge",
+    "shield": {
+      "label": "Award shield: advanced to Phase 2 of the Global Sustainability Challenge 2026-27",
+      "top1": "GLOBAL SUSTAINABILITY",
+      "top2": "CHALLENGE",
+      "main": "PHASE 2",
+      "ribbon": "ADVANCED",
+      "year": "2026–27"
+    },
+    "steps": [
+      {
+        "h": "Phase 1 · IGNITE",
+        "status": "Completed",
+        "p": "We teamed up, defined the problem and designed the solution."
+      },
+      {
+        "h": "Phase 2 · BUILD",
+        "status": "We are here",
+        "p": "We build a working prototype, test it and refine it with feedback from users and mentors."
+      },
+      {
+        "h": "Regional Semifinals",
+        "status": "March 2027",
+        "p": "Phase 2 teams pitch live to a jury."
+      }
+    ]
   },
   "team": {
     "title": "Meet The Team"

@@ -1,15 +1,17 @@
 // The whole dashboard page, top to bottom:
 //   header + nav → hero → ticker → story (photos) → live → readings (KPI cards) →
-//   impact numbers → photo strip → sustainability + SDGs → method → team → FAQ → footer.
+//   impact numbers → photo strip → sustainability + SDGs → method → journey → team → FAQ → footer.
 // SolarSkin's own look: forest greens (sustainability) + solar yellow (energy),
 // Unbounded + Sora fonts, an animated solar-façade skyline, leaf-shaped cards,
 // outlined count-up numbers and sections that rise into view as you scroll.
 // Live values are null until the API exists (Milestone 7). We show "No data yet"
 // rather than fake numbers.
 import { useTranslation } from 'react-i18next';
+import { AchievementLink } from './components/AchievementLink';
 import { CountUp } from './components/CountUp';
 import { FaqSection } from './components/FaqSection';
 import { HeroScene } from './components/HeroScene';
+import { JourneySection } from './components/JourneySection';
 import { LiveSection } from './components/LiveSection';
 import { Marquee } from './components/Marquee';
 import { PhotoCredit } from './components/PhotoCredit';
@@ -52,6 +54,8 @@ export default function App() {
 
           <div className="relative z-10 mx-auto w-full max-w-7xl">
             <div className="max-w-2xl">
+              {/* Achievement badge: jumps to the journey section */}
+              <AchievementLink className="mb-6" />
               <h1 className="font-display text-[clamp(2.2rem,6.5vw,5.25rem)] leading-[1.02] font-bold uppercase">
                 <span className="block animate-rise [animation-delay:120ms]">
                   {t('hero.line1')}
@@ -200,6 +204,9 @@ export default function App() {
             </ol>
           </div>
         </section>
+
+        {/* JOURNEY: our phases in the Global Sustainability Challenge (the hero badge links here) */}
+        <JourneySection />
 
         {/* TEAM: the five people behind SolarSkin */}
         <TeamSection />
