@@ -36,14 +36,14 @@ export function JourneySection() {
           <Reveal delayMs={150} className="lg:order-2">
             <AchievementShield className="w-44 animate-float drop-shadow-[0_18px_40px_rgba(245,184,46,0.18)] sm:w-56" />
           </Reveal>
-        <Reveal className="max-w-3xl">
-          <h2 className="font-display text-[clamp(1.8rem,5vw,3.75rem)] leading-none font-bold uppercase">
-            {t('journey.title')}
-          </h2>
-          <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg">
-            {t('journey.lead')}
-          </p>
-        </Reveal>
+          <Reveal className="max-w-3xl">
+            <h2 className="font-display text-[clamp(1.8rem,5vw,3.75rem)] leading-none font-bold uppercase">
+              {t('journey.title')}
+            </h2>
+            <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg">
+              {t('journey.lead')}
+            </p>
+          </Reveal>
         </div>
 
         <ol className="mt-14 grid gap-10 md:grid-cols-3">

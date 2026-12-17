@@ -22,10 +22,9 @@ describe('<App />', () => {
   it('links the hero badge to the journey section, with Phase 2 as the current step', () => {
     const { container } = render(<App />);
 
-    expect(screen.getByRole('link', { name: /advanced to phase 2/i })).toHaveAttribute(
-      'href',
-      '#journey',
-    );
+    expect(
+      screen.getByRole('link', { name: /phase 2.*global sustainability challenge/i }),
+    ).toHaveAttribute('href', '#journey');
     expect(container.querySelector('#journey [aria-current="step"]')).toHaveTextContent(
       'Phase 2 · BUILD',
     );

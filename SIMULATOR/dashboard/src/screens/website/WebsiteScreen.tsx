@@ -1,13 +1,15 @@
 // SCREEN 2 · The public SolarSkin website, as it will look once real readings arrive.
 // The page is built from the website's OWN components (imported from /frontend/src via "@site"),
-// in the same order as frontend/src/App.tsx. Only the three data sections are new here:
+// in the same order as frontend/src/App.tsx (minus Team). Only the three data sections are new here:
 // Live (power curve), Readings (the KPI cards with values) and Impact (measured totals).
 // The hero and Method markup mirror App.tsx: keep them in sync if App.tsx changes.
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { AchievementLink } from '@site/components/AchievementLink';
 import { CountUp } from '@site/components/CountUp';
 import { FaqSection } from '@site/components/FaqSection';
 import { HeroScene } from '@site/components/HeroScene';
+import { JourneySection } from '@site/components/JourneySection';
 import { KpiCard } from '@site/components/KpiCard';
 import { Marquee } from '@site/components/Marquee';
 import { OrbitBadge } from '@site/components/OrbitBadge';
@@ -94,6 +96,8 @@ export function WebsiteScreen({ state }: { state: SimState }) {
           </div>
         </section>
 
+        <JourneySection />
+
         <FaqSection />
       </main>
       <footer className="bg-forest-950 px-4 py-10 text-center text-xs text-white/50 sm:px-8">
@@ -115,10 +119,14 @@ function Hero() {
       />
       <div className="relative z-10 mx-auto w-full max-w-7xl">
         <div className="max-w-2xl">
-          <p className="mb-6 inline-flex animate-rise items-center gap-2 rounded-full bg-leaf/15 px-4 py-2 text-xs font-semibold text-leaf-300 ring-1 ring-leaf/30 backdrop-blur">
-            <span aria-hidden className="h-2 w-2 rounded-full bg-leaf" />
-            {t('hero.eyebrow')}
-          </p>
+          {/* Place + the achievement badge (same badge as the website), side by side when they fit */}
+          <div className="mb-6 flex flex-wrap gap-3">
+            <AchievementLink />
+            <p className="inline-flex animate-rise items-center gap-2 rounded-full bg-leaf/15 px-4 py-2 text-xs font-semibold text-leaf-300 ring-1 ring-leaf/30 backdrop-blur">
+              <span aria-hidden className="h-2 w-2 rounded-full bg-leaf" />
+              {t('hero.eyebrow')}
+            </p>
+          </div>
           <h1 className="font-display text-[clamp(2.2rem,6.5vw,5.25rem)] leading-[1.02] font-bold uppercase">
             <span className="block animate-rise [animation-delay:120ms]">{t('hero.line1')}</span>
             <span className="block animate-rise text-solar [animation-delay:260ms]">

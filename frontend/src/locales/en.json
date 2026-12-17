@@ -22,7 +22,8 @@
   },
   "hero": {
     "eyebrow": "Façade solar pilot · Fergana, Uzbekistan",
-    "badge": "Advanced to Phase 2 · Global Sustainability Challenge 2026-27",
+    "badgeTag": "Phase 2",
+    "badge": "Advanced · Global Sustainability Challenge 2026-27",
     "line1": "Sunny walls,",
     "line2": "clean power.",
     "lead": "Solar modules on the walls of apartment blocks. Every watt they make and every degree they keep off the wall, measured.",

@@ -36,6 +36,19 @@
   --animate-pop: pop 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.25) both; /* phone notifications popping up */
   --animate-float: float 6s ease-in-out infinite; /* gentle bobbing after they appear */
 
+  /* Hero achievement badge (components/AchievementLink.tsx): a light sweeping across, then a pause */
+  --animate-badge-sweep: badge-sweep 4.5s ease-in-out infinite;
+
+  @keyframes badge-sweep {
+    0% {
+      transform: translateX(0);
+    }
+    45%,
+    100% {
+      transform: translateX(450%);
+    }
+  }
+
   @keyframes pop {
     from {
       opacity: 0;
